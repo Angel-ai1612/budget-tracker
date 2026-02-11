@@ -32,7 +32,7 @@ const env = {
   appSlug: "budget-tracker",
   // S3 URL of the app logo - set this to the URL returned by generate_image when creating custom logo
   // Leave empty to use the default icon from assets/images/icon.png
-  logoUrl: "",
+  logoUrl: "https://private-us-east-1.manuscdn.com/sessionFile/oYB0esu6FnKTlWaQ4LBxo2/sandbox/T8Pt92kvv9TMN5EG2bgs8v-img-1_1770813067000_na1fn_aWNvbg.png?x-oss-process=image/resize,w_1920,h_1920/format,webp/quality,q_80&Expires=1798761600&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvb1lCMGVzdTZGbktUbFdhUTRMQnhvMi9zYW5kYm94L1Q4UHQ5Mmt2djlUTU41RUcyYmdzOHYtaW1nLTFfMTc3MDgxMzA2NzAwMF9uYTFmbl9hV052YmcucG5nP3gtb3NzLXByb2Nlc3M9aW1hZ2UvcmVzaXplLHdfMTkyMCxoXzE5MjAvZm9ybWF0LHdlYnAvcXVhbGl0eSxxXzgwIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk4NzYxNjAwfX19XX0_&Key-Pair-Id=K2HSFNDJXOU9YS&Signature=l5RaXjc8n8PBBvpexAd~~8SnUvAjRT-Mo3D7uqdT~3~Y~JCLZw0ZYr2ZKJ1N0QiDVakFGeTMVs8hbUe8v9WD5MwMB7B2dWd-b9DTEWStdDw0W2amDGFX55TiN1jk9i47aC4S7BXC7BlAw9vmseA7mmxriDNm98ziBQ~6rRnFfFCn1RiTpgzoUJsFhBnMATgQP1bSR5z0dNXk6Pr5frNeFjkY1m6CdVSeIjylF7wB~WvMvPvxRs~LHqHd0ZWymqOvVXg6RjDuXj3xCr7RluE4gVVIm2bTknZiIbdQlMxpHkP2nFhJ22DFVToXjIM23lUvdmJ2HeL0Nc5iQw-or8DehQ__",
   scheme: schemeFromBundleId,
   iosBundleId: bundleId,
   androidPackage: bundleId,
