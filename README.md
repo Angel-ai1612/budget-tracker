@@ -94,3 +94,27 @@ Developed as a mini project for academic purposes.
 ## 📄 License
 
 This project is for educational use only.
+
+## Develop this checkout
+
+The checked-in client uses Expo Router, React Native and TypeScript. `package.json` specifies `pnpm@9.12.0`, and `pnpm-lock.yaml` records dependency resolutions. With that pnpm version installed, run from the repository root:
+
+```bash
+pnpm install --frozen-lockfile
+pnpm dev
+```
+
+The combined development script starts the Node server and Expo web development server. Its Metro command uses POSIX shell parameter expansion (`${EXPO_PORT:-8081}`); on Windows, run it in a compatible shell such as Git Bash or WSL. The default Expo web port is 8081. Server configuration and optional authentication/database setup are described in `server/README.md`.
+
+The client stores budget and expense data through AsyncStorage. Backend integration and device behavior should be verified separately before relying on cross-device persistence.
+
+## Validate changes
+
+```bash
+pnpm check
+pnpm lint
+pnpm test
+pnpm build
+```
+
+These commands run TypeScript checks, Expo lint, Vitest and the server bundle build respectively. `pnpm build` bundles `server/_core/index.ts`; it does not produce an Android or iOS release. Use `pnpm android` or `pnpm ios` to start the relevant Expo development workflow and test on a configured device or simulator.
