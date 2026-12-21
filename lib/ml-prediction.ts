@@ -7,7 +7,9 @@ import { Expense, MLPrediction } from "./types";
 
 export class MLPredictor {
   /**
-   * Calculate daily average spending
+   * Average spending per UTC date that has at least one recorded expense.
+   * Days without expenses are absent from the denominator; the month-end
+   * projection therefore assumes future days spend at this active-day rate.
    */
   static calculateDailyAverage(expenses: Expense[]): number {
     if (expenses.length === 0) return 0;
@@ -88,7 +90,9 @@ export class MLPredictor {
 
   /**
    * Calculate spending velocity (trend)
-   * Returns positive for increasing spending, negative for decreasing
+   * Compares totals in two halves of the transaction list, ordered by timestamp.
+   * These are not equal calendar periods; an odd count puts one extra transaction
+   * in the second half. Returns positive for increasing spending, negative for decreasing.
    */
   static calculateSpendingVelocity(expenses: Expense[]): number {
     if (expenses.length < 2) return 0;
